@@ -1,0 +1,13 @@
+{
+  "name": "minecraft-status-bot",
+  "version": "1.0.0",
+  "description": "Minecraft server oyunçu sayını Discord aktivitesinde göstərən bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "minecraft-server-util": "^5.4.0"
+  }
+}
